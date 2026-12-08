@@ -1,0 +1,28 @@
+:root {
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: #153638;
+  background: #edf4f3;
+}
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; }
+body:has(.unlock-card) { display: grid; place-items: center; padding: 24px; }
+.unlock-card {
+  width: min(100%, 414px);
+  padding: clamp(24px, 6vw, 40px);
+  background: white;
+  border: 1px solid #d5e5e2;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px #123a3b10;
+}
+h1 { margin: 0 0 30px; font-size: 28px; letter-spacing: .02em; }
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+input, form button { width: 100%; min-height: 48px; border-radius: 9px; font: inherit; }
+input { border: 1px solid #99b9b5; padding: 10px 12px; }
+form button { border: 0; background: #135c58; color: #fff; font-weight: 650; margin-top: 14px; cursor: pointer; }
+form button:disabled { opacity: .7; cursor: wait; }
+:focus-visible { outline: 3px solid #2a8277; outline-offset: 3px; }
+#status { min-height: 1.3em; margin: 14px 0 0; font-size: 14px; color: #405d5d; }
+.image-view { width: min(1100px, 100%); margin: 0 auto; padding: 20px; }
+.image-view a { display: inline-block; margin-bottom: 16px; color: #135c58; }
+.image-view img { display: block; max-width: 100%; height: auto; }
+
