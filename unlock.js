@@ -792,7 +792,7 @@ async function unlock(key) {
 function addLockButton() {
   const control = document.createElement("div");
   control.style.cssText = "position:fixed;z-index:2147483647;right:14px;bottom:14px";
-  const shadow = control.attachShadow({ mode: "closed" });
+  const shadow = control.attachShadow({ mode: "open" });
   const button = document.createElement("button");
   button.textContent = "\u9501\u5B9A\u770B\u677F";
   button.style.cssText = "font:600 13px system-ui;color:#174e4c;background:#f0f8f6;border:1px solid #aac8c4;border-radius:8px;padding:8px 11px;cursor:pointer";
